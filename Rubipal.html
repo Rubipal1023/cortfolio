@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Webpage</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background: #f5f5f5;
+    }
+    header {
+      background: #7b2cbf;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 20px;
+      font-weight: bold;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+    .sidebar {
+      background: #f3c4fb;
+      width: 200px;
+      padding: 20px 0;
+      position: fixed;
+      top: 60px;
+      bottom: 60px;
+    }
+    .sidebar a {
+      display: block;
+      padding: 12px 20px;
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .sidebar a:hover {
+      background: #7b2cbf;
+      color: white;
+    }
+    .content {
+      margin-left: 220px;
+      margin-top: 70px;
+      padding: 20px 40px;
+      flex: 1;
+    }
+    .content h2 {
+      color: #7b2cbf;
+    }
+    .progress {
+      background: #ddd;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      overflow: hidden;
+    }
+    .progress div {
+      height: 25px;
+      color: white;
+      text-align: center;
+      line-height: 25px;
+      font-weight: bold;
+    }
+    footer {
+      background: #240046;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+    }
+    footer a {
+      color: #ffb3c1;
+      margin: 0 8px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media screen and (max-width: 768px) {
+      .sidebar {
+        width: 100%;
+        position: relative;
+        top: 0;
+        display: flex;
+        justify-content: space-around;
+      }
+      .content {
+        margin-left: 0;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>My Webpage</div>
+    <div>Rubi Pal</div>
+  </header>
+
+  <div class="sidebar">
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="content">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am Rubi Pal, a passionate learner and aspiring web developer.  
+         I enjoy creating beautiful and responsive webpages using HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>HTML</p>
+      <div class="progress"><div style="width: 90%; background: #9d4edd;">90%</div></div>
+      <p>CSS</p>
+      <div class="progress"><div style="width: 80%; background: #ff6f91;">80%</div></div>
+      <p>JavaScript</p>
+      <div class="progress"><div style="width: 70%; background: #ff9671;">70%</div></div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <table border="1" cellpadding="10">
+        <tr>
+          <th>Company</th>
+          <th>Role</th>
+          <th>Duration</th>
+        </tr>
+        <tr>
+          <td>ABC Pvt Ltd</td>
+          <td>Web Developer Intern</td>
+          <td>2024 - 2025</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <label>Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br><br>
+        <label>Email:</label><br>
+        <input type="email" placeholder="Enter your email"><br><br>
+        <label>Message:</label><br>
+        <textarea rows="4" cols="40" placeholder="Write your message"></textarea><br><br>
+        <button type="submit" style="background:#7b2cbf; color:white; padding:8px 16px; border:none; border-radius:5px;">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 Rubi Pal. All rights reserved. <br>
+    Designed & Developed by Rubi Pal <br>
+    <a href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn</a> | 
+    <a href="https://github.com/your-username" target="_blank">GitHub</a> | 
+    <a href="https://instagram.com/your-username" target="_blank">Instagram</a>
+  </footer>
+
+</body>
+</html>
